@@ -8,7 +8,7 @@ Physical drawing
 Overview
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
-The module mainly uses a grayscale sensor for line detection, which is a photoelectric sensor with strong anti-interference, in which the light source of the transmitter tube adopts a bright white concentrating LED, and the light emitted from the end of the transmitter tube is reflected by different environmental backgrounds, and finally received by the photosensitive receiver tube, and the impedance of the photosensitive receiver tube changes with the change of the intensity of the reflected light (the stronger the reflected light, the smaller the resistance value), and finally the dual output of digital and analog signals is realized through the voltage division and op-amp comparison circuit.
+        The module mainly uses a grayscale sensor for line detection, which is a photoelectric sensor with strong anti-interference, in which the light source of the transmitter tube adopts a bright white concentrating LED, and the light emitted from the end of the transmitter tube is reflected by different environmental backgrounds, and finally received by the photosensitive receiver tube, and the impedance of the photosensitive receiver tube changes with the change of the intensity of the reflected light (the stronger the reflected light, the smaller the resistance value), and finally the dual output of digital and analog signals is realized through the voltage division and op-amp comparison circuit.
         The grayscale sensor module has a very good recognition effect on different background environments of white light reflection, and the greater the background difference, the better the resolution effect. Compared with ordinary infrared sensors, grayscale sensors have higher anti-interference ability.
         The module supports five digital outputs, identifying the black line output 0 and not recognizing the black line output 1, and we can adjust the tracking detection height by setting the grayscale reflection simulation threshold.The module can also directly read the analog voltage value on the five-way grayscale receiver sensor, and the value is larger when the black line is detected or closer to the black line, and vice versa.
 
@@ -29,6 +29,7 @@ Specifications
 * Interface Type: PH2.0-4Pin (G V SDA SCL)
 * Detection height: 0.5cm ~ 4 cm
 * Output values: analog and digital values
+* I2C address: 0x50
 
 Pin definition
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
